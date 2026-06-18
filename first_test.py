@@ -22,7 +22,7 @@ def test_open_google():
     assert "Google" in title
 
 def main():
-    title = open_google(headless=False, wait_ms=5000)
+    title = open_google(headless=True, wait_ms=5000)
     print(f"Opened Google: {title}")
 
 if __name__ == "__main__":
